@@ -1,0 +1,521 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  scroll-behavior: smooth;
+}
+body {
+  height: 300vh;
+}
+a,
+span {
+  display: inline-block;
+}
+img {
+  max-width: 100%;
+}
+.clear {
+  clear: both;
+}
+.container {
+  width: 75%;
+  margin: auto;
+  padding: 40px 20px;
+}
+/*  Start of hero section . */
+.hero {
+  padding-top: 50px;
+  background-color: #f9fafb;
+}
+.hero .container {
+  /* padding: 10px 20px; */
+}
+.hero .container .hero__content {
+  width: 50%;
+  float: left;
+  padding-right: 40px;
+}
+.hero .container .hero__content h1 {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 50px;
+  margin-bottom: 10px;
+  padding: 15px;
+  color: #000;
+}
+.hero .container .hero__content p {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 20px;
+  font-weight: lighter;
+  line-height: 25px;
+  margin-bottom: 20px;
+  padding: 15px;
+  color: #666;
+}
+.hero .container .hero__content .button_1 {
+  background-color: #000;
+  color: #fff;
+  font-size: 18px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  padding: 15px 35px;
+  border-radius: 10px;
+  border: none;
+  margin-left: 10px;
+  cursor: pointer;
+}
+.hero .container .hero__content .button_2 {
+  background-color: #fff;
+  color: #000;
+  font-size: 18px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  padding: 15px 35px;
+  margin-left: 5px;
+  border-radius: 10px;
+  border: 2px solid #ddd;
+  cursor: pointer;
+}
+.hero .container .hero__image {
+  width: 50%;
+  float: left;
+  padding: 50px 10px 50px 40px;
+  text-align: center;
+  /* box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); */
+}
+.hero .container .hero__image img {
+  width: 80%;
+  height: 350px;
+  border-radius: 15px;
+}
+/*  End of hero section . */
+
+/* Start of why-choose-us section . */
+
+.why-choose-us {
+  /* background-color: tomato; */
+}
+.why-choose-us .container {
+  /* padding: 10px 20px; */
+}
+.why-choose-us .container .title {
+  text-align: center;
+  padding: 50px 0 50px 0;
+}
+.why-choose-us .container .title h2 {
+  margin-bottom: 20px;
+}
+.why-choose-us .container .title p {
+  width: 60%;
+  margin: auto;
+  color: #4a5565;
+  font-size: 15px;
+}
+.benefits_cards {
+  /* background-color: tomato; */
+}
+.benefits_cards .card_1,
+.benefits_cards .card_2,
+.benefits_cards .card_3 {
+  width: 31.5%;
+  height: 300px;
+  float: left;
+  text-align: center;
+  padding: 40px 35px 35px;
+  border-radius: 16px;
+}
+
+.benefits_cards .card_1,
+.benefits_cards .card_2 {
+  margin-right: 2.75%;
+}
+
+.benefits_cards .card_1 {
+  background-color: #dbeafe;
+  border: 1px solid #bfdbfe;
+}
+
+.benefits_cards .card_2 {
+  background-color: #d0fae5;
+  border: 1px solid #a7f3d0;
+}
+
+.benefits_cards .card_3 {
+  background-color: #f3e8ff;
+  border: 1px solid #e9d5ff;
+}
+
+.benefits_cards .card_1 h2,
+.benefits_cards .card_2 h2,
+.benefits_cards .card_3 h2 {
+  margin-bottom: 10px;
+  font-size: 25px;
+  line-height: 1.2;
+  color: #020617;
+}
+
+.benefits_cards .card_1 p,
+.benefits_cards .card_2 p,
+.benefits_cards .card_3 p {
+  font-size: 15px;
+}
+
+.benefits_cards .icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 14px;
+  margin: 0 auto 34px;
+  padding: 20px;
+}
+
+.benefits_cards .inner {
+  width: 40px;
+  height: 40px;
+  background-color: #fff;
+  border-radius: 9px;
+}
+
+.benefits_cards .card_1 .icon {
+  background-color: #155dfc;
+}
+
+.benefits_cards .card_2 .icon {
+  background-color: #009966;
+}
+
+.benefits_cards .card_2 .inner {
+  border-radius: 50%;
+}
+
+.benefits_cards .card_3 .icon {
+  background-color: #9810fa;
+}
+.more_benefits {
+  margin-top: 60px;
+}
+.why-choose-us .more_benefits .image {
+  width: 50%;
+  height: 350px;
+  float: left;
+  background-image: url("../images/why-choose-us.png");
+  background-size: 100% 100%;
+  border-radius: 15px;
+}
+.why-choose-us .more_benefits .content {
+  width: 50%;
+  float: left;
+  padding-left: 35px;
+}
+.why-choose-us .more_benefits .content h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+.why-choose-us .more_benefits .content .one {
+  border-left: solid 3px #000;
+  padding: 10px 20px;
+  margin-bottom: 10px;
+}
+.why-choose-us .more_benefits .content .one h2 {
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+.why-choose-us .more_benefits .content .one p {
+  font-size: 15px;
+  font-weight: 400;
+  color: #666;
+}
+/* End of why-choose-us section . */
+
+/* Start of testimonials section . */
+.testimonials {
+  background-color: #f9fafb;
+  margin-top: 50px;
+}
+/* .testimonials .container {
+  background-color: teal;
+} */
+.testimonials .container .title {
+  width: 60%;
+  margin: auto;
+  text-align: center;
+  margin-bottom: 25px;
+}
+.testimonials .container .title h2 {
+  margin-bottom: 10px;
+  font-size: 35px;
+}
+/* .testimonials .container .reveiws {
+  width: 90%;
+  margin: 0 auto;
+} */
+.testimonials .container .reveiws .card1,
+.testimonials .container .reveiws .card2,
+.testimonials .container .reveiws .card3 {
+  width: 31.5%;
+  height: 265px;
+  float: left;
+  border-radius: 10px;
+}
+.testimonials .container .reveiws .card1,
+.testimonials .container .reveiws .card2 {
+  margin-right: 2.75%;
+}
+.testimonials .container .reveiws .card1 {
+  background-color: #eff6ff;
+  border: solid 2px #bedbff;
+}
+.testimonials .container .reveiws .card2 {
+  background-color: #ecfdf5;
+  border: solid 2px #a4f4cf;
+}
+.testimonials .container .reveiws .card3 {
+  background-color: #faf5ff;
+  border: solid 2px #e9d4ff;
+}
+.testimonials .container .reveiws .card1 .card-header,
+.testimonials .container .reveiws .card2 .card-header,
+.testimonials .container .reveiws .card3 .card-header {
+  margin: 15px 15px;
+}
+.testimonials .container .reveiws .card1 .author_image,
+.testimonials .container .reveiws .card2 .author_image,
+.testimonials .container .reveiws .card3 .author_image {
+  float: left;
+  width: 70px;
+  height: 70px;
+  border-radius: 35px;
+  background-size: 100% 100%;
+  margin-right: 15px;
+}
+.testimonials .container .reveiws .card1 .author_image {
+  background-image: url("../images/avatar-1.jpg");
+  background-size: 100% 100%;
+}
+.testimonials .container .reveiws .card2 .author_image {
+  background-image: url("../images/avatar-2.jpg");
+  background-size: 100% 100%;
+}
+.testimonials .container .reveiws .card3 .author_image {
+  background-image: url("../images/avatar-3.jpg");
+  background-size: 100% 100%;
+}
+.testimonials .container .reveiws .card1 .author_info,
+.testimonials .container .reveiws .card2 .author_info,
+.testimonials .container .reveiws .card3 .author_info {
+  padding: 4px;
+}
+.testimonials .container .reveiws .card1 .author_info p,
+.testimonials .container .reveiws .card2 .author_info p,
+.testimonials .container .reveiws .card3 .author_info p {
+  color: #666;
+  font-size: 14px;
+}
+.testimonials .container .reveiws .card1 .card-body,
+.testimonials .container .reveiws .card2 .card-body,
+.testimonials .container .reveiws .card3 .card-body {
+  padding: 15px 15px;
+}
+.testimonials .container .reveiws .card1 .card-body p,
+.testimonials .container .reveiws .card2 .card-body p,
+.testimonials .container .reveiws .card3 .card-body p {
+  color: #4c5768;
+}
+.testimonials .statistics {
+  border: solid 3px #e2e8f0;
+  margin-top: 30px;
+  border-radius: 5px;
+}
+.testimonials .statistics .info {
+  width: 25%;
+  float: left;
+  padding: 35px 10px;
+  background-color: #f1f5f9;
+  text-align: center;
+}
+.testimonials .statistics .info h3 {
+  font-size: 30px;
+}
+.testimonials .statistics .info p {
+  color: #666;
+  font-size: 14px;
+}
+/* End of testimonials section . */
+/* Start of memebership-form section. */
+
+.memebership-form {
+  /* background-color: tomato; */
+  /* height: 1000px; */
+  margin-top: 50px;
+}
+/* .memebership-form .container {
+  background-color: teal;
+  height: 1000px;
+} */
+.memebership-form .container .title {
+  width: 60%;
+  margin: 0 auto 30px;
+  text-align: center;
+}
+.memebership-form .container .title h2 {
+  margin-bottom: 15px;
+}
+.memebership-form .container .title p {
+  color: #666;
+  font-size: 14px;
+}
+.memebership-form .container .form-group {
+  width: 80%;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #f9fafb;
+  border-radius: 8px;
+}
+.memebership-form .container .form-group .name .fName,
+.memebership-form .container .form-group .name .lName {
+  width: 50%;
+  float: left;
+  /* padding: 0 20px; */
+}
+.memebership-form .container .form-group .name {
+  margin-bottom: 20px;
+}
+.memebership-form .container .form-group .name .fName input,
+.memebership-form .container .form-group .name .lName input {
+  width: 92%;
+  margin: auto;
+  border-radius: 5px;
+  border: solid 1px #d1d5dc;
+  font-size: 18px;
+}
+.memebership-form .container .form-group label {
+  display: block;
+  margin-bottom: 10px;
+  color: #364153;
+  font-size: 18px;
+}
+.memebership-form .container .form-group input {
+  width: 96%;
+  padding: 15px 0 15px 10px;
+  border-radius: 5px;
+  border: solid 1px #d1d5dc;
+  font-size: 17px;
+  background-color: transparent;
+}
+.memebership-form .container .form-group .email,
+.memebership-form .container .form-group .phone,
+.memebership-form .container .form-group .membership,
+.memebership-form .container .form-group .fitness-goals {
+  width: 100%;
+  margin: 0 auto 20px;
+}
+.memebership-form .container .form-group .membership select {
+  width: 96%;
+  padding: 15px 10px;
+  border-radius: 5px;
+  border: solid 1px #d1d5dc;
+  font-size: 17px;
+  background-color: transparent;
+}
+.memebership-form .container .form-group .fitness-goals input {
+  width: 96%;
+  padding: 15px 0 75px 15px;
+}
+.memebership-form .container .form-group button {
+  width: 96%;
+  background-color: #000;
+  padding: 10px 0;
+  color: #fff;
+  font-size: 22px;
+  border: none;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+.memebership-form .container .subm {
+  text-align: center;
+  color: #4c5768;
+  font-size: 14px;
+}
+/* End of memebership-form section. */
+
+/* Start of footer section.  */
+
+.footer {
+  background-color: #101828;
+  margin-top: 35px;
+  padding-bottom: 35px;
+}
+.footer .container .fit-core {
+  width: 50%;
+  float: left;
+  padding: 0 25px;
+}
+.footer .container h2 {
+  color: white;
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+.footer .container h3 {
+  color: white;
+  margin-bottom: 10px;
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+.footer .container h4 {
+  color: white;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+.footer .container p {
+  color: #819197;
+  margin-bottom: 15px;
+  font-size: 16px;
+  line-height: 25px;
+}
+.footer .container ul li {
+  display: inline-block;
+  padding: 0 20px 0 0;
+  list-style: none;
+}
+.footer .container a {
+  color: #819197;
+  text-decoration: none;
+}
+.footer .container .quik-links,
+.footer .container .contact-info {
+  width: 25%;
+  float: left;
+}
+.footer .container .quik-links {
+  padding: 0 60px;
+}
+.footer .container .contact-info {
+  padding: 0 0 0 25px;
+}
+.footer .container .quik-links ul li {
+  margin-bottom: 10px;
+  list-style: none;
+}
+.footer .content {
+  margin-bottom: 30px;
+}
+.footer .container .hr {
+  width: 100%;
+  height: 0.5px;
+  background-color: #819197;
+  opacity: 0.5;
+  margin-bottom: 20px;
+}
+.footer .container .copyright .one {
+  float: left;
+  width: 30%;
+}
+.footer .container .copyright p {
+  font-size: 12px;
+}
+.footer .container .copyright .two {
+  width: 30;
+  float: left;
+  margin-left: 375px;
+}
+.footer .container .copyright .two ul li {
+  font-size: 12px;
+}
+/* End of footer section.  */
